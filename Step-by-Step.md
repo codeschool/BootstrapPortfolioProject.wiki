@@ -42,7 +42,7 @@ In this step we will add a footer element that contains your contact information
 
 Let's make sure we get rid of any other elements that were left from our previous page.
 
-- Remove the ".header", ".tagline", ".skills" and ".contact" elements as the same information should all be part of the carousel, marketing and footer elements
+- Remove the `.header`, `.tagline`, `.skills` and `.contact` elements as the same information should all be part of the carousel, marketing and footer elements
 
 By now your page should look similar to this one:
 
