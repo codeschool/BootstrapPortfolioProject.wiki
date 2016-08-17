@@ -30,7 +30,7 @@ In this step we will be taking advantage of [Bootstrap's Grid System](http://get
   - an `<h3>` tag with the name of a skill (ie. "HTML & CSS", or "JavaScript", or "Design", etc)
   - a `<p>` tag describing why you enjoy using this tech skill (ie. "I enjoy making the web come to life with Angular", etc)
 
-## The footer element
+## Step 4: The footer element
 
 In this step we will add a footer element that contains your contact information. This footer element should be placed immediately after the ".marketing" element we just created.
 
@@ -38,7 +38,7 @@ In this step we will add a footer element that contains your contact information
 - Add an `<h3>` tag inside the footer element with the same title we had before for our contact element
 - Add a `<p>` tag with the same description we had previously under our contact element
 
-## Cleaning things up
+## Step 5: Cleaning things up
 
 Let's make sure we get rid of any other elements that were left from our previous page.
 
