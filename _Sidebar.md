@@ -1,0 +1,5 @@
+1. [Welcome](https://github.com/codeschool/project-bootstrap-portfolio/wiki)
+2. [Prerequisites](https://github.com/codeschool/project-bootstrap-portfolio/wiki/Prerequisites)
+3. [Setup](https://github.com/codeschool/project-bootstrap-portfolio/wiki/Setup)
+4. [What we'll build](https://github.com/codeschool/project-bootstrap-portfolio/wiki/What-we'll-build)
+5. [Step by step](https://github.com/codeschool/project-bootstrap-portfolio/wiki/Step-by-step)
