@@ -44,6 +44,6 @@ Let's make sure we get rid of any other elements that were left from our previou
 
 - Remove the ".header", ".tagline", ".skills" and ".contact" elements as the same information should all be part of the carousel, marketing and footer elements
 
-## Optional step: custom styling
+## Optional Step: Custom Styling
 
 For this optional step, open the `src/main.css` file and customize things as much as you'd like!
