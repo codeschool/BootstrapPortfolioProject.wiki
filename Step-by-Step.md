@@ -27,7 +27,7 @@ In this step we will be taking advantage of [Bootstrap's Grid System](http://get
 - Inside the row `<div>`, add three `<div>` elements with the `col-md-4` class, which will create three columns that stack next to each other.
 - Inside each of these column div elements, add three elements:
   - a `<span>` tag with the "glyphicon" class, plus another class indicating which icon you'd like to use. [Pick an icon](http://getbootstrap.com/components/#glyphicons-glyphs) from Bootstrap's documentation. This icon should be related to be skill you're about to describe. (ie. "glyphicon-music", or "glyphicon-camera", etc).
-  - an `<h3>` tag with the name of a skill (ie. "HTML & CSS", or "JavaScript", or "Design", etc)
+  - an `<h2>` tag with the name of a skill (ie. "HTML & CSS", or "JavaScript", or "Design", etc)
   - a `<p>` tag describing why you enjoy using this tech skill (ie. "I enjoy making the web come to life with Angular", etc)
 
 ## Step 4: The footer element
@@ -35,8 +35,9 @@ In this step we will be taking advantage of [Bootstrap's Grid System](http://get
 In this step we will add a footer element that contains your contact information. This footer element should be placed immediately after the ".marketing" element we just created.
 
 - Add a `<div>` element and give it the "footer" CSS class.
-- Add an `<h3>` tag inside the footer element with the same title we had before for our contact element
-- Add a `<p>` tag with the same description we had previously under our contact element
+- Inside the footer, add a `<div>` element give it the "container" CSS class.
+- Inside the container, add an `<h3>` tag with the same title we had before for our contact element
+- After the `<h3>` tag, add a `<p>` tag with the same description we had under our former contact element
 
 ## Step 5: Cleaning things up
 
