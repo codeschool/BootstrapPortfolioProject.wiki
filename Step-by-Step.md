@@ -12,7 +12,7 @@ You can learn more about Bootstrap's Nav Bar in the [official documentation](htt
 
 ## Step 2: The Carousel
 
-You can learn more about Bootstrap's Carousel in the [official documentation](http://getbootstrap.com/javascript/#carousel). We made a [sample carousel](https://github.com/codeschool/project-bootstrap-portfolio/wiki/Sample-Carousel) available so you can also copy, paste and make modifications to complete this step.
+You can learn more about Bootstrap's Carousel in the [official documentation](http://getbootstrap.com/javascript/#carousel). We made a [sample carousel](https://github.com/codeschool/BootstrapPortfolioProject/wiki/Sample-Carousel) available so you can also copy, paste and make modifications to complete this step.
 
 - Place the carousel immediately under the navbar from Step 1
 - Modify the three `<h1>` and `<p>` tags that are found under each `.item` element within the carousel to include three taglines. You can either use similar content that was already available in the page (under "Who I am", "What I do", etc) or come up with original content for yourself.
